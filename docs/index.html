@@ -1,0 +1,21 @@
+<!DOCTYPE html><html lang="zh"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Video Agent Skill · 免费AI视频额度</title>
+<style>body{font-family:system-ui;margin:0;background:#0b0f14;color:#e6edf3}
+main{max-width:860px;margin:auto;padding:32px 20px}h1{font-size:28px}
+.card{background:#121a24;border:1px solid #243447;border-radius:12px;padding:16px;margin:12px 0}
+.g{display:inline-block;padding:2px 10px;border-radius:99px;font-weight:700}
+.S{background:#7c2d12;color:#fdba74}.A{background:#14532d;color:#86efac}.B{background:#1e3a5f;color:#93c5fd}
+a{color:#58a6ff}small{color:#8b949e}</style></head><body><main>
+<h1>🎬 免费AI视频额度清单</h1>
+<p>每天核实更新 · S/A/B/C分级 · 绑卡/实名/自动续费全标注</p>
+<div id="list">加载中…</div>
+<p><small>数据来自仓库 data/deals.json · <a href="https://github.com/songmingdi123-cloud/free-video-agent-skill">GitHub仓库</a></small></p>
+<script>
+fetch('../data/deals.json').then(r=>r.json()).then(d=>{
+ document.getElementById('list').innerHTML=d.deals.map(x=>
+ `<div class="card"><span class="g ${x.grade}">${x.grade}</span> <b>${x.name}</b><br>
+ ${x.credits} · ${x.resolution} · 截止 ${x.deadline||'无'}<br>
+ <small>绑卡:${x.card?'要':'不要'} 实名:${x.real_name?'要':'不要'} 自动续费:${x.auto_renew?'有':'无'} 地区:${x.region}</small></div>`).join('')
+ +`<p><small>更新于 ${d.updated}</small></p>`});
+</script></main></body></html>
