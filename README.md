@@ -1,5 +1,10 @@
 # Free Video Agent Skill · 免费AI视频智能体技能
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Daily updated](https://img.shields.io/badge/deals-updated%20daily-brightgreen)
+![Agent Skill](https://img.shields.io/badge/Agent%20Skill-Claude%20Code%20%2F%20Codex-blue)
+![PRs welcome](https://img.shields.io/badge/PRs-welcome-orange)
+
 > 每天更新的免费AI视频额度清单 + 一键生成脚本 + 可直接装进 Claude Code / Codex 的 Agent Skill。
 > A daily-updated list of free AI video credits, a one-command generation script, and an Agent Skill for Claude Code / Codex.
 
@@ -50,3 +55,16 @@ python3 scripts/moss_video.py --prompt-file prompts/storyboard-example.md --firs
 ## License
 
 MIT
+
+## Roadmap
+
+- [x] Daily-verified free credits list with S/A/B/C grading and trap labels
+- [x] One-command MOSS-MOVA-1.1 generation (text-to-video + first-frame)
+- [x] Agent Skill for Claude Code / Codex
+- [ ] Google Flow / Dreamina daily-credit automation guides
+- [ ] Local Wan 2.2 one-click setup for 8GB GPUs
+- [ ] Star-history and deal-expiry notifications
+
+## Star History
+
+If this saved you money, a star helps other creators find it before their credits expire.

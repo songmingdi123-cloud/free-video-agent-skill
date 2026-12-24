@@ -1,0 +1,16 @@
+name: New free deal / 新福利
+description: Report a new free AI video credit offer
+body:
+  - type: input
+    id: name
+    attributes: {label: Product / 产品名}
+    validations: {required: true}
+  - type: input
+    id: url
+    attributes: {label: Official URL / 官方链接}
+    validations: {required: true}
+  - type: textarea
+    id: terms
+    attributes:
+      label: Terms / 条款
+      description: Credits, resolution, watermark, deadline, card/real-name/auto-renew/region limits
