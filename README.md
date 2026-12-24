@@ -29,6 +29,14 @@ python3 scripts/moss_video.py --prompt "雪夜古城，红披风将领抱拳借�
 python3 scripts/moss_video.py --prompt-file prompts/storyboard-example.md --first-frame first.jpg --out out.mp4
 ```
 
+## CLI
+
+```bash
+python3 scripts/free_video.py list --grade S     # 只看S级路线
+python3 scripts/free_video.py expiring --days 7  # 7天内过期的福利
+python3 scripts/free_video.py generate --prompt "雪夜古城借箭" --out out.mp4
+```
+
 ## 当前免费路线（2026-12-24核实）
 
 | 路线 | 免费额度 | 分辨率 | 备注 |
@@ -61,6 +69,9 @@ MIT
 - [x] Daily-verified free credits list with S/A/B/C grading and trap labels
 - [x] One-command MOSS-MOVA-1.1 generation (text-to-video + first-frame)
 - [x] Agent Skill for Claude Code / Codex
+- [x] `free-video` CLI: list routes, expiry alerts, one-command generate
+- [x] Machine-readable `data/deals.json` + tests
+- [x] Storyboard prompt template library
 - [ ] Google Flow / Dreamina daily-credit automation guides
 - [ ] Local Wan 2.2 one-click setup for 8GB GPUs
 - [ ] Star-history and deal-expiry notifications
