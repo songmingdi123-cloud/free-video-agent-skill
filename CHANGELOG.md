@@ -1,4 +1,11 @@
 # Changelog
+## 2026-12-27
+- Deals list date refreshed to 2026-12-27; added Adobe Firefly (daily free generations, count not published), Krea (100 compute units/day, ~2x 5s 512p, personal use only) and LTX Studio (800 one-time credits), per 2026-12-26/27 checks of official pricing/help pages; unpublished numbers marked as such
+- Added data-integrity test: unique deal names and ISO updated date
+## 2026-12-26
+- Deals list re-verified and date refreshed to 2026-12-26 (README, data/deals.md, data/deals.json)
+- Added Scrapling scraping guide for fetching official deal pages (public pages only, verify before listing)
+
 ## 2026-12-24
 - Initial release: daily free-credits list (S/A/B/C, trap labels), MOSS one-command script, Agent Skill
 - free-video CLI (list / expiring / generate), deals.json, tests, prompt templates

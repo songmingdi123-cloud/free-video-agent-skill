@@ -10,3 +10,11 @@ def test_expiring_runs():
 def test_deals_json_valid():
     d = json.load(open(os.path.join(ROOT, "data", "deals.json")))
     assert all(x["grade"] in "SABC" for x in d["deals"])
+
+def test_deals_unique_and_dated():
+    from datetime import date
+    d = json.load(open(os.path.join(ROOT, "data", "deals.json")))
+    names = [x["name"] for x in d["deals"]]
+    assert len(names) == len(set(names))
+    date.fromisoformat(d["updated"])  # raises if not ISO date
+    assert all(x["credits"] and x["resolution"] for x in d["deals"])
