@@ -37,7 +37,7 @@ python3 scripts/free_video.py expiring --days 7  # 7天内过期的福利
 python3 scripts/free_video.py generate --prompt "雪夜古城借箭" --out out.mp4
 ```
 
-## 当前免费路线（2026-12-27核实）
+## 当前免费路线（2026-12-28核实）
 
 | 路线 | 免费额度 | 分辨率 | 备注 |
 |---|---|---|---|
@@ -52,6 +52,8 @@ python3 scripts/free_video.py generate --prompt "雪夜古城借箭" --out out.m
 | Adobe Firefly | 每日免费生成（次数未公布） | 未公布 | 无可见水印，自家模型可商用 |
 | Krea | 每天100计算单位 | 512p | 无水印，仅个人使用 |
 | LTX Studio | 一次性800积分 | 未公布 | 不续 |
+| Hailuo AI（海螺） | 新号一次性150积分，3天过期 | 768p | 带水印，无每日续领 |
+| Kling AI（可灵）Basic | 每月登录积分（数量未公布） | 1080p以下 | 带水印不可商用，每日积分仅订阅用户 |
 
 完整清单与避坑标注见 [data/deals.md](data/deals.md)，每天更新。
 

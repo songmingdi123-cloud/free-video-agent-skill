@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "deals": [
   {
    "name": "ADC CapCut credits",
@@ -116,6 +116,28 @@
    "grade": "B",
    "credits": "800 one-time",
    "resolution": "not published",
+   "deadline": null,
+   "card": false,
+   "real_name": false,
+   "auto_renew": false,
+   "region": "none"
+  },
+  {
+   "name": "Hailuo AI (MiniMax)",
+   "grade": "B",
+   "credits": "150 one-time welcome credits, expire 3 days after grant, no daily refill",
+   "resolution": "768p",
+   "deadline": null,
+   "card": false,
+   "real_name": false,
+   "auto_renew": false,
+   "region": "none"
+  },
+  {
+   "name": "Kling AI Basic",
+   "grade": "B",
+   "credits": "monthly login credits for non-subscribers (amount not published, valid 31 days); daily credits are subscribers-only",
+   "resolution": "below 1080p (1080p/4K not on free plan)",
    "deadline": null,
    "card": false,
    "real_name": false,

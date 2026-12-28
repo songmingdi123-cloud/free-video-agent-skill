@@ -1,4 +1,6 @@
 # Changelog
+## 2026-12-28
+- Deals list date refreshed to 2026-12-28; added Hailuo AI (150 one-time welcome credits expiring 3 days after grant, no daily refill, watermarked) and Kling AI Basic (monthly login credits for non-subscribers, amount not published, valid 31 days; daily credits subscribers-only), per December 2026 checks of official subscription/credit-rule pages; unpublished numbers marked as such, and the "66 free credits/day" Kling claim flagged as the $1=66-credits exchange rate
 ## 2026-12-27
 - Deals list date refreshed to 2026-12-27; added Adobe Firefly (daily free generations, count not published), Krea (100 compute units/day, ~2x 5s 512p, personal use only) and LTX Studio (800 one-time credits), per 2026-12-26/27 checks of official pricing/help pages; unpublished numbers marked as such
 - Added data-integrity test: unique deal names and ISO updated date
