@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "deals": [
   {
    "name": "ADC CapCut credits",
@@ -138,6 +138,28 @@
    "grade": "B",
    "credits": "monthly login credits for non-subscribers (amount not published, valid 31 days); daily credits are subscribers-only",
    "resolution": "below 1080p (1080p/4K not on free plan)",
+   "deadline": null,
+   "card": false,
+   "real_name": false,
+   "auto_renew": false,
+   "region": "none"
+  },
+  {
+   "name": "Leonardo.Ai Free",
+   "grade": "B",
+   "credits": "150 fast tokens/day, reset daily, no rollover; Auto model only, public creations",
+   "resolution": "not published for free video",
+   "deadline": null,
+   "card": false,
+   "real_name": false,
+   "auto_renew": false,
+   "region": "none"
+  },
+  {
+   "name": "Pika Free (trap: 0 credits)",
+   "grade": "C",
+   "credits": "0 monthly credits; credit packs only (from $25), no commercial license on Free",
+   "resolution": "up to 4K (paid credits)",
    "deadline": null,
    "card": false,
    "real_name": false,

@@ -1,4 +1,6 @@
 # Changelog
+## 2026-12-29
+- Deals list date refreshed to 2026-12-29; added Leonardo.Ai Free (150 fast tokens/day, daily reset, Auto model only, public creations, per official pricing page) and Pika Free as a C-grade trap (0 monthly credits, credit packs from $25, no commercial license on Free, per Dec 22-24 2026 checks of pika.art/pricing); noted Luma pricing page lists no standing free plan (conflicts with legacy help-center text, not listed until resolved)
 ## 2026-12-28
 - Deals list date refreshed to 2026-12-28; added Hailuo AI (150 one-time welcome credits expiring 3 days after grant, no daily refill, watermarked) and Kling AI Basic (monthly login credits for non-subscribers, amount not published, valid 31 days; daily credits subscribers-only), per December 2026 checks of official subscription/credit-rule pages; unpublished numbers marked as such, and the "66 free credits/day" Kling claim flagged as the $1=66-credits exchange rate
 ## 2026-12-27

@@ -37,7 +37,7 @@ python3 scripts/free_video.py expiring --days 7  # 7天内过期的福利
 python3 scripts/free_video.py generate --prompt "雪夜古城借箭" --out out.mp4
 ```
 
-## 当前免费路线（2026-12-28核实）
+## 当前免费路线（2026-12-29核实）
 
 | 路线 | 免费额度 | 分辨率 | 备注 |
 |---|---|---|---|
@@ -54,6 +54,8 @@ python3 scripts/free_video.py generate --prompt "雪夜古城借箭" --out out.m
 | LTX Studio | 一次性800积分 | 未公布 | 不续 |
 | Hailuo AI（海螺） | 新号一次性150积分，3天过期 | 768p | 带水印，无每日续领 |
 | Kling AI（可灵）Basic | 每月登录积分（数量未公布） | 1080p以下 | 带水印不可商用，每日积分仅订阅用户 |
+| Leonardo.Ai Free | 每天150 fast tokens | 免费视频分辨率未公布 | 每日重置不结转，仅Auto模型，作品公开 |
+| Pika Free（避坑） | 0积分/月 | 付费积分最高4K | 免费版生成不了，须买积分包（$25起），无商用许可 |
 
 完整清单与避坑标注见 [data/deals.md](data/deals.md)，每天更新。
 
