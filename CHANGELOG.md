@@ -1,4 +1,6 @@
 # Changelog
+## 2026-12-30
+- Deals list date refreshed to 2026-12-30; added Viggle Free (daily-refreshing free credits, web amount not published, app listing says up to 5 videos/day, watermarked, 7-day storage, no commercial use, per official viggle.ai/pricing) and HeyGen Free (3 watermarked videos/month, 1-3 by region per help center, up to 1 minute each, no card, 720p per help center, per official heygen.com/pricing); noted Hedra pricing page lists no free plan (conflicts with third-party 300-credits claims, not listed until resolved)
 ## 2026-12-29
 - Deals list date refreshed to 2026-12-29; added Leonardo.Ai Free (150 fast tokens/day, daily reset, Auto model only, public creations, per official pricing page) and Pika Free as a C-grade trap (0 monthly credits, credit packs from $25, no commercial license on Free, per Dec 22-24 2026 checks of pika.art/pricing); noted Luma pricing page lists no standing free plan (conflicts with legacy help-center text, not listed until resolved)
 ## 2026-12-28
