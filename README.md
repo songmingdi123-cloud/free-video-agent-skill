@@ -37,7 +37,7 @@ python3 scripts/free_video.py expiring --days 7  # 7天内过期的福利
 python3 scripts/free_video.py generate --prompt "雪夜古城借箭" --out out.mp4
 ```
 
-## 当前免费路线（2026-12-30核实）
+## 当前免费路线（2026-12-31核实）
 
 | 路线 | 免费额度 | 分辨率 | 备注 |
 |---|---|---|---|
@@ -58,6 +58,8 @@ python3 scripts/free_video.py generate --prompt "雪夜古城借箭" --out out.m
 | Pika Free（避坑） | 0积分/月 | 付费积分最高4K | 免费版生成不了，须买积分包（$25起），无商用许可 |
 | Viggle Free | 免费积分每日刷新（数量未公布） | 未公布 | 带水印，一次1条，只存7天，不可商用 |
 | HeyGen Free | 每月3条带水印（按地区1–3条） | 720p（帮助中心口径） | 每条最长1分钟，不绑卡，个人使用 |
+| DomoAI | 新号一次性30积分（官方称永不过期） | 480P示例 | 够一条4秒Seedance 2.5，无每月续领，免费输出带水印 |
+| Fliki Free | 每月3积分≈3分钟视频 | 720p | 带水印，不绑卡，每月重置不结转，无商用权 |
 
 完整清单与避坑标注见 [data/deals.md](data/deals.md)，每天更新。
 

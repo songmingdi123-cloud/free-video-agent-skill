@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "deals": [
   {
    "name": "ADC CapCut credits",
@@ -187,6 +187,28 @@
    "real_name": false,
    "auto_renew": false,
    "region": "varies (quota by region)"
+  },
+  {
+   "name": "DomoAI",
+   "grade": "B",
+   "credits": "30 one-time credits for new accounts (never expire per official site; example: one 4s 480P Seedance 2.5 clip), no monthly refill, daily per-tool limits",
+   "resolution": "480P example on free credits (cost varies by model/settings)",
+   "deadline": null,
+   "card": false,
+   "real_name": false,
+   "auto_renew": false,
+   "region": "none"
+  },
+  {
+   "name": "Fliki Free",
+   "grade": "B",
+   "credits": "3 credits/month (=3 minutes of 720p video or up to 12 minutes voiceover), monthly reset, no rollover, no card",
+   "resolution": "720p",
+   "deadline": null,
+   "card": false,
+   "real_name": false,
+   "auto_renew": false,
+   "region": "none"
   }
  ]
 }

@@ -1,4 +1,6 @@
 # Changelog
+## 2026-12-31
+- Deals list date refreshed to 2026-12-31; added DomoAI (30 one-time new-account credits, never expire per official site, example one 4s 480P Seedance 2.5 clip, no monthly refill, watermarked free output) and Fliki Free (3 credits/month = ~3 minutes of 720p watermarked video or up to 12 minutes voiceover, no card, monthly reset, no rollover, no commercial rights, per official fliki.ai); noted Kaiber has no free plan in December 2026 checks (only a $5 5-day trial auto-converting to $29/month Creator, legacy 50 free credits gone, not listed as a free route)
 ## 2026-12-30
 - Deals list date refreshed to 2026-12-30; added Viggle Free (daily-refreshing free credits, web amount not published, app listing says up to 5 videos/day, watermarked, 7-day storage, no commercial use, per official viggle.ai/pricing) and HeyGen Free (3 watermarked videos/month, 1-3 by region per help center, up to 1 minute each, no card, 720p per help center, per official heygen.com/pricing); noted Hedra pricing page lists no free plan (conflicts with third-party 300-credits claims, not listed until resolved)
 ## 2026-12-29
