@@ -1,4 +1,6 @@
 # Changelog
+## 2027-01-01
+- Deals list date refreshed to 2027-01-01; added VEED Free (50 AI credits/month on plans page, free credits only in some regions per help center, watermarked 720p exports up to 10 minutes, 10 min auto subtitles/month, per Dec 23-30 2026 checks of official veed.io/pricing) and FlexClip Free (720p watermarked exports up to 10 minutes, 12 projects, 1 stock video + 1 stock audio per project, limited AI trials, no commercial use of stock/generated content on Free, per Dec 2-30 2026 checks of official flexclip.com pricing); noted invideo has no standing free plan since its Nov 19 2026 terms (paid Basic from $9/month, legacy weekly free minutes gone, not listed as a free route)
 ## 2026-12-31
 - Deals list date refreshed to 2026-12-31; added DomoAI (30 one-time new-account credits, never expire per official site, example one 4s 480P Seedance 2.5 clip, no monthly refill, watermarked free output) and Fliki Free (3 credits/month = ~3 minutes of 720p watermarked video or up to 12 minutes voiceover, no card, monthly reset, no rollover, no commercial rights, per official fliki.ai); noted Kaiber has no free plan in December 2026 checks (only a $5 5-day trial auto-converting to $29/month Creator, legacy 50 free credits gone, not listed as a free route)
 ## 2026-12-30

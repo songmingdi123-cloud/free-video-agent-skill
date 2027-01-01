@@ -37,7 +37,7 @@ python3 scripts/free_video.py expiring --days 7  # 7天内过期的福利
 python3 scripts/free_video.py generate --prompt "雪夜古城借箭" --out out.mp4
 ```
 
-## 当前免费路线（2026-12-31核实）
+## 当前免费路线（2027-01-01核实）
 
 | 路线 | 免费额度 | 分辨率 | 备注 |
 |---|---|---|---|
@@ -60,6 +60,9 @@ python3 scripts/free_video.py generate --prompt "雪夜古城借箭" --out out.m
 | HeyGen Free | 每月3条带水印（按地区1–3条） | 720p（帮助中心口径） | 每条最长1分钟，不绑卡，个人使用 |
 | DomoAI | 新号一次性30积分（官方称永不过期） | 480P示例 | 够一条4秒Seedance 2.5，无每月续领，免费输出带水印 |
 | Fliki Free | 每月3积分≈3分钟视频 | 720p | 带水印，不绑卡，每月重置不结转，无商用权 |
+
+| VEED Free | 每月50 AI积分（仅部分地区） | 720p | 带水印，导出最长10分钟，每月10分钟自动字幕 |
+| FlexClip Free | 720p带水印导出，AI限量试用 | 720p | 最长10分钟，12个项目，免费素材不可商用 |
 
 完整清单与避坑标注见 [data/deals.md](data/deals.md)，每天更新。
 

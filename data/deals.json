@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "deals": [
   {
    "name": "ADC CapCut credits",
@@ -203,6 +203,28 @@
    "name": "Fliki Free",
    "grade": "B",
    "credits": "3 credits/month (=3 minutes of 720p video or up to 12 minutes voiceover), monthly reset, no rollover, no card",
+   "resolution": "720p",
+   "deadline": null,
+   "card": false,
+   "real_name": false,
+   "auto_renew": false,
+   "region": "none"
+  },
+  {
+   "name": "VEED Free",
+   "grade": "B",
+   "credits": "50 AI credits/month listed on plans page (free credits only in some regions per help center); watermarked exports up to 10 minutes, 10 min auto subtitles/month",
+   "resolution": "720p",
+   "deadline": null,
+   "card": false,
+   "real_name": false,
+   "auto_renew": false,
+   "region": "free credits vary by region"
+  },
+  {
+   "name": "FlexClip Free",
+   "grade": "B",
+   "credits": "720p watermarked exports up to 10 minutes, 12 saved projects, 1 stock video + 1 stock audio per project, limited AI trials; stock/generated content not for commercial use on Free",
    "resolution": "720p",
    "deadline": null,
    "card": false,
