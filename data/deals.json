@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "deals": [
   {
    "name": "ADC CapCut credits",
@@ -225,6 +225,39 @@
    "name": "FlexClip Free",
    "grade": "B",
    "credits": "720p watermarked exports up to 10 minutes, 12 saved projects, 1 stock video + 1 stock audio per project, limited AI trials; stock/generated content not for commercial use on Free",
+   "resolution": "720p",
+   "deadline": null,
+   "card": false,
+   "real_name": false,
+   "auto_renew": false,
+   "region": "none"
+  },
+  {
+   "name": "Descript Free",
+   "grade": "B",
+   "credits": "60 media minutes/month + 100 one-time AI credits (no refill), 5GB storage, no card",
+   "resolution": "720p watermarked",
+   "deadline": null,
+   "card": false,
+   "real_name": false,
+   "auto_renew": false,
+   "region": "none"
+  },
+  {
+   "name": "OpusClip Free",
+   "grade": "B",
+   "credits": "60 credits/month (1 credit = 1 minute of source video, no rollover); watermarked, no editing, clips exportable for 3 days only, personal non-commercial use",
+   "resolution": "up to 1080p",
+   "deadline": null,
+   "card": false,
+   "real_name": false,
+   "auto_renew": false,
+   "region": "none"
+  },
+  {
+   "name": "Pictory Free Trial",
+   "grade": "B",
+   "credits": "14-day trial, 300 credits (~10 minutes of video), no card, watermarked downloads; no standing free plan",
    "resolution": "720p",
    "deadline": null,
    "card": false,

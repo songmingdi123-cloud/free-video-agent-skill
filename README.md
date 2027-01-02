@@ -37,7 +37,7 @@ python3 scripts/free_video.py expiring --days 7  # 7天内过期的福利
 python3 scripts/free_video.py generate --prompt "雪夜古城借箭" --out out.mp4
 ```
 
-## 当前免费路线（2027-01-01核实）
+## 当前免费路线（2027-01-02核实）
 
 | 路线 | 免费额度 | 分辨率 | 备注 |
 |---|---|---|---|
@@ -63,6 +63,9 @@ python3 scripts/free_video.py generate --prompt "雪夜古城借箭" --out out.m
 
 | VEED Free | 每月50 AI积分（仅部分地区） | 720p | 带水印，导出最长10分钟，每月10分钟自动字幕 |
 | FlexClip Free | 720p带水印导出，AI限量试用 | 720p | 最长10分钟，12个项目，免费素材不可商用 |
+| Descript Free | 每月60媒体分钟+一次性100 AI积分 | 720p | 带水印，不绑卡，AI积分不续领，5GB存储 |
+| OpusClip Free | 每月60积分（1积分=1分钟源视频） | 最高1080p | 带水印不可编辑，成片3天内须导出，仅个人非商用 |
+| Pictory Free Trial | 14天试用300积分≈10分钟视频 | 720p | 带水印，不绑卡，无常设免费档，试用后须付费 |
 
 完整清单与避坑标注见 [data/deals.md](data/deals.md)，每天更新。
 
